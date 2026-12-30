@@ -2,6 +2,7 @@
 "use strict";
 const PAGE_SIZE=9, params=new URLSearchParams(location.search);
 const requestedYear=params.get("year"), requestedSlug=params.get("slug");
+const listMain=document.getElementById("list-content");
 const isPostPage=/post\.html$/.test(location.pathname);
 let POSTS=[];
 const esc=v=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
@@ -15,7 +16,7 @@ async function loadPosts(){
 }
 function renderHeader(){
  const nav=document.getElementById("year-nav");if(!nav)return;
- nav.innerHTML=[...new Set(POSTS.map(yearOf).filter(Boolean))].sort((a,b)=>+b-+a).map(y=>`<a href="./index.html?year=${encodeURIComponent(y)}"${!isPostPage&&requestedYear===y?' aria-current="page"':""}>${esc(y)}</a>`).join("");
+ nav.innerHTML=[...new Set(POSTS.map(yearOf).filter(Boolean))].sort((a,b)=>+b-+a).map(y=>`<a href="./index.html?year=${encodeURIComponent(y)}"${!isPostPage&&!listMain&&requestedYear===y?' aria-current="page"':""}>${esc(y)}</a>`).join("");
 }
 function renderHome(){
  const main=document.getElementById("home-content");if(!main)return;
@@ -34,6 +35,19 @@ function renderPost(){
  const gallery=Array.isArray(p.gallery)?p.gallery.map(i=>{const src=typeof i==="string"?i:i.src,alt=typeof i==="string"?"":(i.alt||"");return src?`<figure class="article-figure"><img class="article-content-image" src="${esc(src)}" alt="${esc(alt)}" loading="lazy"></figure>`:"";}).join(""):"";
  main.innerHTML=`<article class="article"><header class="article-header"><h1 class="article-title">${esc(p.title)}</h1>${p.dateLabel?`<p class="article-date">${esc(p.dateLabel)}</p>`:""}</header>${p.image?`<img class="article-image" src="${esc(p.image)}" alt="${esc(p.imageAlt||p.title)}">`:""}<div class="article-content">${paras}${gallery}</div><p class="article-back"><a href="./index.html">← Back to all posts</a></p></article>`;
 }
-async function start(){try{POSTS=await loadPosts();renderHeader();isPostPage?renderPost():renderHome();}catch(e){console.error(e);const el=document.getElementById(isPostPage?"post-content":"home-content");if(el)el.innerHTML=`<section class="empty-state"><h1>Posts could not be loaded</h1><p>Check posts/index.json and the individual post files.</p><p>${esc(e.message)}</p></section>`;}}
+async function renderList(){
+ const box=document.getElementById("list-items"),path=listMain.dataset.list;
+ try{
+  const r=await fetch(path);if(!r.ok)throw Error("Could not load "+path+" ("+r.status+")");
+  const items=await r.json();if(!Array.isArray(items))throw Error(path+" must be an array.");
+  box.innerHTML=items.length?`<ul class="item-list">${items.map(i=>{
+   if(!i.title)throw Error("Every item in "+path+" needs a title.");
+   const title=/^https?:\/\//.test(i.link||"")?`<a href="${esc(i.link)}">${esc(i.title)}</a>`:esc(i.title);
+   const by=[i.by,i.year].filter(Boolean).map(esc).join(", ");
+   return `<li><h2 class="item-title">${title}</h2>${by?`<p class="item-by">${by}</p>`:""}${i.note?`<p class="item-note">${esc(i.note)}</p>`:""}</li>`;
+  }).join("")}</ul>`:"<p>Nothing here yet.</p>";
+ }catch(e){console.error(e);box.innerHTML=`<p>This list could not be loaded.</p><p>${esc(e.message)}</p>`;}
+}
+async function start(){if(listMain){renderList();try{POSTS=await loadPosts();renderHeader();}catch(e){console.error(e);}return;}try{POSTS=await loadPosts();renderHeader();isPostPage?renderPost():renderHome();}catch(e){console.error(e);const el=document.getElementById(isPostPage?"post-content":"home-content");if(el)el.innerHTML=`<section class="empty-state"><h1>Posts could not be loaded</h1><p>Check posts/index.json and the individual post files.</p><p>${esc(e.message)}</p></section>`;}}
 start();
 })();

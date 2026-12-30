@@ -42,6 +42,24 @@ Posts are sorted newest-first. The homepage shows at most nine posts per page; P
 
 The first and third sample posts use illustrative sorting dates because dates were not visible for them in the screenshot. Replace these with the correct dates before publishing, or leave the date blank if the post should not be assigned a year.
 
+## Currently reading and Recommended films
+
+The two tabs in the header open `reading.html` and `films.html`. Their contents live in `lists/reading.json` and `lists/films.json`, and appear in the order written there. Only `title` is required:
+
+```json
+[
+  {
+    "title": "Title of the book or film",
+    "by": "Author or director",
+    "year": 1999,
+    "note": "A sentence about it.",
+    "link": "https://example.com"
+  }
+]
+```
+
+An empty list (`[]`) shows "Nothing here yet."
+
 ## Publish with GitHub Pages
 
 1. Create a GitHub repository for the site.
