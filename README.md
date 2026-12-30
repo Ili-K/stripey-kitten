@@ -9,7 +9,7 @@ A lightweight, responsive blog inspired by the screenshot supplied for the proje
 - `js/posts.js` — the post list and the place to add/edit your content.
 - `js/app.js` — automatically builds the header years, sorts and filters posts, handles pagination, and renders post pages.
 - `css/styles.css` — layout and responsive styling.
-- `assets/images/` — local sample images cropped from your reference screenshot. Replace these with your own image files for the live site.
+- `assets/images/<post-slug>/` — one directory of photos per post, named after the post's `slug`.
 
 ## Add or edit a post
 
@@ -21,7 +21,7 @@ Open `js/posts.js` and add an object to `window.BLOG_POSTS`. For example:
   title: "A New Post",
   date: "2026-10-19",
   dateLabel: "Oct 19, 2026",
-  image: "./assets/images/a-new-post.jpg",
+  image: "./assets/images/a-new-post/a-new-post.jpg",
   imageAlt: "A short description of the image",
   content: [
     "This is the first paragraph.",
@@ -32,7 +32,7 @@ Open `js/posts.js` and add an object to `window.BLOG_POSTS`. For example:
 
 Then follow these steps:
 
-1. Add the image file to `assets/images/` and set the `image` path to match its filename.
+1. Create the directory `assets/images/<post-slug>/`, add the image file to it, and set the `image` path to match.
 2. Give each post a unique `slug`; it is used in the post URL.
 3. Set `date` in `YYYY-MM-DD` format. This date controls sorting and which year appears in the header.
 4. Set `dateLabel` to the text readers should see below the title. It is optional, so it can be an empty string.

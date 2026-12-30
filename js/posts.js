@@ -14,7 +14,7 @@ window.BLOG_POSTS = [
     title: "Niigata",
     date: "2026-10-13", // Sample sorting date; replace with the real date.
     dateLabel: "Oct 13, 2026",
-    image: "./assets/images/DSC_2730.JPG",
+    image: "./assets/images/niigata/DSC_2730.jpg",
     imageAlt: "Two butterflies hanging beneath a branch of white flowers",
     content: [
       "Replace this sample text with the text of your post.",
@@ -26,7 +26,7 @@ window.BLOG_POSTS = [
     title: "Tadami, Yurari",
     date: "2026-10-12",
     dateLabel: "Oct 12, 2026", // Sample sorting date; replace with the real date.
-    image: "./assets/images/DSC_2578.JPG",
+    image: "./assets/images/tadami-yurari/DSC_2578.jpg",
     imageAlt: "River winding through a forested mountain valley",
     content: [
       "Replace this sample text with the text of your post.",
@@ -38,7 +38,7 @@ window.BLOG_POSTS = [
     title: "Nikko II",
     date: "2026-10-11", // Sample sorting date; replace with the real date.
     dateLabel: "Oct 11, 2026",
-    image: "./assets/images/DSC_2349.JPG",
+    image: "./assets/images/nikko-ii/DSC_2349.jpg",
     imageAlt: "Red wooden shrine surrounded by greenery in Japan",
     content: [
       "Replace this sample text with the text of your post.",
@@ -50,7 +50,7 @@ window.BLOG_POSTS = [
     title: "Nikko",
     date: "2026-10-10", // Sample sorting date; replace with the real date.
     dateLabel: "Oct 10, 2026",
-    image: "./assets/images/DSC_2098.JPG",
+    image: "./assets/images/nikko/DSC_2098.jpg",
     imageAlt: "Black-and-white close-up of a bee on a flower",
     content: [
       "Replace this sample text with the text of your post.",
