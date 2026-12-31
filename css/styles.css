@@ -30,20 +30,18 @@ a {
 }
 
 .site-header {
-  position: relative;
-  display: flex;
+  display: grid;
+  /* Years stay centered while there is room, and scroll when there is not. */
+  grid-template-columns: minmax(max-content, 1fr) minmax(0, auto) minmax(max-content, 1fr);
   min-height: 75px;
   align-items: center;
-  justify-content: center;
+  column-gap: 24px;
   padding: 14px 24px;
   border-bottom: 1px solid var(--rule-color);
 }
 
 .site-logo {
-  position: absolute;
-  left: 24px;
-  top: 50%;
-  transform: translateY(-50%);
+  justify-self: start;
   color: var(--text-color);
   font-family: Georgia, "Times New Roman", serif;
   font-size: 36px;
@@ -58,9 +56,8 @@ a {
 .year-nav {
   display: flex;
   align-items: center;
-  justify-content: center;
   gap: 18px;
-  max-width: calc(100% - 300px);
+  grid-column: 2;
   overflow-x: auto;
   scrollbar-width: none;
   white-space: nowrap;
@@ -70,6 +67,15 @@ a {
   display: none;
 }
 
+.site-nav {
+  display: flex;
+  grid-column: 3;
+  justify-self: end;
+  gap: 18px;
+  white-space: nowrap;
+}
+
+.site-nav a,
 .year-nav a {
   flex: 0 0 auto;
   font-size: 21px;
@@ -78,6 +84,11 @@ a {
   text-decoration: none;
 }
 
+.site-nav a[aria-current],
+.site-nav a:hover,
+.site-nav a:focus-visible,
+.item-title a:hover,
+.item-title a:focus-visible,
 .year-nav a:hover,
 .year-nav a:focus-visible,
 .article-back a:hover,
@@ -227,6 +238,40 @@ a.pagination-button:focus-visible {
   margin: 0 0 1.1em;
 }
 
+.item-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.item-list li {
+  padding: 20px 0;
+  border-top: 1px solid #e6e6e6;
+}
+
+.item-title {
+  margin: 0;
+  font-size: 23px;
+  font-weight: 400;
+  letter-spacing: -0.42px;
+  line-height: 1.25;
+}
+
+.item-title a {
+  text-decoration: none;
+}
+
+.item-by,
+.item-note {
+  margin: 4px 0 0;
+  font-size: 17px;
+  line-height: 1.5;
+}
+
+.item-by {
+  color: #595959;
+}
+
 .article-back {
   max-width: 740px;
   margin: 38px auto 0;
@@ -287,6 +332,7 @@ a.pagination-button:focus-visible {
     font-size: 33px;
   }
 
+  .site-nav a,
   .year-nav a {
     font-size: 19px;
   }
@@ -299,6 +345,7 @@ a.pagination-button:focus-visible {
   }
 
   .site-header {
+    display: flex;
     min-height: 0;
     align-items: flex-start;
     flex-direction: column;
@@ -307,19 +354,23 @@ a.pagination-button:focus-visible {
   }
 
   .site-logo {
-    position: static;
-    transform: none;
     font-size: 32px;
   }
 
+  .site-nav {
+    align-self: flex-start;
+    flex-wrap: wrap;
+    gap: 8px 17px;
+  }
+
   .year-nav {
-    justify-content: flex-start;
     gap: 17px;
     width: 100%;
     max-width: 100%;
     padding: 1px 0 3px;
   }
 
+  .site-nav a,
   .year-nav a {
     font-size: 17px;
   }
