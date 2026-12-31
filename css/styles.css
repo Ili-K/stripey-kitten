@@ -267,6 +267,10 @@ a.pagination-button:focus-visible {
   margin: 0;
 }
 
+.article-content .article-byline {
+  margin: 28px 0 0;
+}
+
 .item-list {
   margin: 0;
   padding: 0;
