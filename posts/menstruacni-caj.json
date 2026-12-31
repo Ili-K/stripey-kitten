@@ -6,6 +6,7 @@
   "image": "./assets/images/menstruacni-caj/menstruacni-caj.jpg",
   "imageAlt": "Sušený měsíček a další bylinky na talíři",
   "imageSize": "small",
+  "preview": "square",
   "paragraphs": [
     "Když mám menstruaci, tak si vždycky chci někam zalízt a hibernovat. Většinou se mi nechce vynakládat moc energie, a tak jsem se docela naučila si na tohle období plánovat víc odpočinku. Co si ale budem, občas prostě přijde život a je potřeba i během menstruace zatnout zuby a dát na chvíli odpočinku sbohem a šáteček.",
     "To ale neznamená, že když nevyjde původní plán, tak je všechno ztraceno. Pro tyhle případy, kdy jsem unavená, přepracovaná a podrážděná, je nejlepší si na chvilku v tichosti sednout do křesla s ženským čajem a vědomě si jen tak popíjet.",
@@ -14,5 +15,5 @@
     "Jak o sebe během menstruace rády pečujete vy?"
   ],
   "gallery": [],
-  "byline": "Napsala Moon Affair"
+  "byline": "– napsala Moon Affair"
 }

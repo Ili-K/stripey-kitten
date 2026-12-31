@@ -130,6 +130,12 @@ a {
   background: #f4f4f4;
 }
 
+/* Posts with "preview": "square"; the photo is cropped around its center. */
+.post-card-image--square {
+  aspect-ratio: 1;
+  object-fit: cover;
+}
+
 .post-card-title,
 .post-date {
   margin: 6px 0 0;

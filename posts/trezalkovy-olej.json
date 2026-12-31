@@ -6,6 +6,7 @@
   "image": "./assets/images/trezalkovy-olej/trezalka.jpg",
   "imageAlt": "Lahvička třezalkového oleje v ruce",
   "imageSize": "small",
+  "preview": "square",
   "paragraphs": [
     "Zatím jsem se nedostala ke sběru bylinek v zimě, i když vím, že to taky jde. Zato si teď užívám opečovávání mými vlastnoručně vyrobenými olejíčky.",
     "Třezalkový macerát v olivovém oleji používám večer na obličej a je to teda velká paráda. Funguje skvěle na pupínky, pleť je po něm krásně vláčná a olejíček vůbec nedráždí.",
@@ -13,5 +14,5 @@
     "U třezalkového oleje bylo dokázáno, že zvyšuje lokální prokrvení. A kudy teče víc krve, tam můžou snadněji doplout buňky a molekuly, které pomáhají s hojením."
   ],
   "gallery": [],
-  "byline": "Napsala Moon Affair"
+  "byline": "– napsala Moon Affair"
 }

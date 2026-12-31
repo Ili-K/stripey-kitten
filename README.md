@@ -40,7 +40,9 @@ Then follow these steps:
 
 For small photos, add `"imageSize": "small"` to the post's file in `posts/`. The post page then shows its photos 240px wide so they stay sharp; the homepage preview is unchanged.
 
-To sign a post, add `"byline": "Napsala Moon Affair"`. It appears in italics below the post.
+To crop a post's homepage preview to a square, add `"preview": "square"`. The photo file itself is not changed.
+
+To sign a post, add `"byline": "– napsala Moon Affair"`. It appears in italics below the post.
 
 Posts are sorted newest-first. The homepage shows at most nine posts per page; Previous and Next appear when there are more than nine posts in the selected view. The year links are generated only for years represented in the post data, and selecting a year filters the homepage to posts from that year. The homepage without a year selected shows posts from all years.
 
