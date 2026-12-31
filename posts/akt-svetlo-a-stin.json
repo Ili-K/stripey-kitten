@@ -1,0 +1,23 @@
+{
+  "slug": "akt-svetlo-a-stin",
+  "title": "Akt světlo a stín",
+  "date": "2026-04-19",
+  "dateLabel": "Apr 19, 2026",
+  "image": "./assets/images/akt-svetlo-a-stin/akt-1.jpg",
+  "imageAlt": "Černobílý akt, první fotka",
+  "imageWidth": 703,
+  "imageHeight": 1040,
+  "paragraphs": [
+    "Workshop Akt světlo a stín. Díky moc Angelovi za organizaci a Terce za ztvárnění všech mých kreativních výmyslů."
+  ],
+  "gallery": [
+    {
+      "src": "./assets/images/akt-svetlo-a-stin/akt-2.jpg",
+      "alt": "Černobílý akt, druhá fotka"
+    },
+    {
+      "src": "./assets/images/akt-svetlo-a-stin/akt-3.jpg",
+      "alt": "Černobílý akt, třetí fotka"
+    }
+  ]
+}
