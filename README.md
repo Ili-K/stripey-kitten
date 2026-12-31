@@ -44,7 +44,7 @@ To crop a post's homepage preview to a square, add `"preview": "square"`. The ph
 
 To sign a post, add `"byline": "– napsala Moon Affair"`. It appears in italics below the post.
 
-Posts are sorted newest-first. The homepage shows at most nine posts per page; Previous and Next appear when there are more than nine posts in the selected view. The year links are generated only for years represented in the post data, and selecting a year filters the homepage to posts from that year. The homepage without a year selected shows posts from all years.
+Posts are sorted newest-first. The homepage shows at most nine posts per page; Previous and Next appear when there are more than nine posts in the selected view. The year links are generated only for years represented in the post data, and selecting a year filters the homepage to posts from that year. The homepage without a year selected shows posts from the last two years, counted back from today; older posts stay reachable through the year links. To change the period, edit `HOME_YEARS` in `js/app.js`.
 
 The first and third sample posts use illustrative sorting dates because dates were not visible for them in the screenshot. Replace these with the correct dates before publishing, or leave the date blank if the post should not be assigned a year.
 
