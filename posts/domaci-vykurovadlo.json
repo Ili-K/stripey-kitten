@@ -5,8 +5,9 @@
   "dateLabel": "Oct 20, 2020",
   "image": "./assets/images/domaci-vykurovadlo/vykurovadlo.jpg",
   "imageAlt": "Doutnající šalvějové vykuřovadlo před svíčkami",
+  "imageWidth": 564,
+  "imageHeight": 560,
   "imageSize": "small",
-  "preview": "square",
   "paragraphs": [
     "Jak na domácí vykuřovadlo ze šalvěje lékařské?",
     "Pro sběr očistných bylin si velmi ráda vybírám mocné dny v roce – teď to může být třeba Samhain.",

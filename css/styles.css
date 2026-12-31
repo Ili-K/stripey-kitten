@@ -108,8 +108,14 @@ a {
   grid-template-columns: repeat(4, minmax(0, 1fr));
   align-items: start;
   column-gap: var(--grid-gap);
-  row-gap: 42px;
+  row-gap: var(--grid-gap);
   padding: 80px var(--page-gutter) 0;
+}
+
+/* Set by js/app.js, which places each post under the shortest column. */
+.post-grid--arranged {
+  grid-auto-rows: 1px;
+  row-gap: 0;
 }
 
 .post-card {
@@ -128,12 +134,6 @@ a {
   height: auto;
   border: 1px solid #e6e6e6;
   background: #f4f4f4;
-}
-
-/* Posts with "preview": "square"; the photo is cropped around its center. */
-.post-card-image--square {
-  aspect-ratio: 1;
-  object-fit: cover;
 }
 
 .post-card-title,
@@ -417,7 +417,6 @@ a.pagination-button:focus-visible {
   .post-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     padding-top: 32px;
-    row-gap: 30px;
   }
 
   .post-card-title,
@@ -458,7 +457,6 @@ a.pagination-button:focus-visible {
 @media (max-width: 420px) {
   .post-grid {
     grid-template-columns: 1fr;
-    row-gap: 28px;
   }
 
   .post-card-title,

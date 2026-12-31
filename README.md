@@ -40,7 +40,9 @@ Then follow these steps:
 
 For small photos, add `"imageSize": "small"` to the post's file in `posts/`. The post page then shows its photos 240px wide so they stay sharp; the homepage preview is unchanged.
 
-To crop a post's homepage preview to a square, add `"preview": "square"`. The photo file itself is not changed.
+Homepage previews always keep the photo's own proportions. Each post is placed under the shortest column, so the gaps between posts are equal and the rows do not line up. Optional `"imageWidth"` and `"imageHeight"` (the pixel size of the `image` file) keep the page from shifting while photos load.
+
+To show a place in italics above the text, add `"location": "Sognefjord, Norsko"`.
 
 To sign a post, add `"byline": "– napsala Moon Affair"`. It appears in italics below the post.
 
