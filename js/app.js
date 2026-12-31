@@ -1,6 +1,6 @@
 (() => {
 "use strict";
-const PAGE_SIZE=9, params=new URLSearchParams(location.search);
+const PAGE_SIZE=9, HOME_YEARS=2, params=new URLSearchParams(location.search);
 const requestedYear=params.get("year"), requestedSlug=params.get("slug");
 const listMain=document.getElementById("list-content");
 const isPostPage=/post\.html$/.test(location.pathname);
@@ -8,6 +8,13 @@ let POSTS=[];
 const esc=v=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const yearOf=p=>{const m=typeof p.date==="string"&&p.date.match(/^(\d{4})-\d{2}-\d{2}$/);return m?m[1]:null};
 const sorted=a=>[...a].sort((x,y)=>(Date.parse(y.date||"")||0)-(Date.parse(x.date||"")||0));
+// The homepage shows the last HOME_YEARS years; undated posts stay, since no year link leads to them.
+// If nothing is that recent, it shows everything rather than an empty page.
+function recent(list){
+ const from=new Date();from.setFullYear(from.getFullYear()-HOME_YEARS);
+ const hits=list.filter(p=>!yearOf(p)||Date.parse(p.date)>=from.getTime());
+ return hits.length?hits:list;
+}
 async function loadPosts(){
  const r=await fetch("./posts/index.json"); if(!r.ok) throw Error("Could not load posts/index.json ("+r.status+")");
  const paths=await r.json(); if(!Array.isArray(paths)) throw Error("posts/index.json must be an array of post file paths.");
@@ -20,20 +27,20 @@ function renderHeader(){
 }
 function renderHome(){
  const main=document.getElementById("home-content");if(!main)return;
- const filtered=sorted(POSTS).filter(p=>!requestedYear||yearOf(p)===requestedYear);
+ const filtered=sorted(requestedYear?POSTS.filter(p=>yearOf(p)===requestedYear):recent(POSTS));
  const total=Math.max(1,Math.ceil(filtered.length/PAGE_SIZE)),page=Math.min(Math.max(1,parseInt(params.get("page")||"1",10)||1),total);
  const cards=filtered.slice((page-1)*PAGE_SIZE,page*PAGE_SIZE).map(p=>`<article class="post-card"><a class="post-card-link" href="./post.html?slug=${encodeURIComponent(p.slug)}" aria-label="Read ${esc(p.title)}"><img class="post-card-image${p.preview==="square"?" post-card-image--square":""}" src="${esc(p.image||"")}" alt="${esc(p.imageAlt||p.title)}" loading="lazy"><h2 class="post-card-title">${esc(p.title)}</h2>${p.dateLabel?`<p class="post-date">${esc(p.dateLabel)}</p>`:""}</a></article>`).join("");
  const yq=requestedYear?"&year="+encodeURIComponent(requestedYear):"";
- main.innerHTML=filtered.length?`<section class="post-grid" aria-label="Recent blog posts">${cards}</section><nav class="pagination" aria-label="Post pages">${page>1?`<a class="pagination-button" href="./index.html?page=${page-1}${yq}">Previous</a>`:'<span class="pagination-button is-disabled">Previous</span>'}<span class="pagination-status">Page ${page} of ${total}</span>${page<total?`<a class="pagination-button" href="./index.html?page=${page+1}${yq}">Next</a>`:'<span class="pagination-button is-disabled">Next</span>'}</nav>`:`<section class="empty-state"><p>No posts found.</p><a href="./index.html">View all posts</a></section>`;
+ main.innerHTML=filtered.length?`<section class="post-grid" aria-label="Recent blog posts">${cards}</section><nav class="pagination" aria-label="Post pages">${page>1?`<a class="pagination-button" href="./index.html?page=${page-1}${yq}">Previous</a>`:'<span class="pagination-button is-disabled">Previous</span>'}<span class="pagination-status">Page ${page} of ${total}</span>${page<total?`<a class="pagination-button" href="./index.html?page=${page+1}${yq}">Next</a>`:'<span class="pagination-button is-disabled">Next</span>'}</nav>`:`<section class="empty-state"><p>No posts found.</p><a href="./index.html">Back to homepage</a></section>`;
 }
 function renderPost(){
  const main=document.getElementById("post-content");if(!main)return;
  const p=POSTS.find(x=>x.slug===requestedSlug);
- if(!p){main.innerHTML='<section class="empty-state"><h1>Post not found</h1><a href="./index.html">Back to all posts</a></section>';return;}
+ if(!p){main.innerHTML='<section class="empty-state"><h1>Post not found</h1><a href="./index.html">Back to homepage</a></section>';return;}
  document.title=p.title+" | Stripey Kitten";
  const paras=Array.isArray(p.paragraphs)?p.paragraphs.map(t=>`<p>${esc(t)}</p>`).join(""):"";
  const gallery=Array.isArray(p.gallery)?p.gallery.map(i=>{const src=typeof i==="string"?i:i.src,alt=typeof i==="string"?"":(i.alt||"");return src?`<figure class="article-figure"><img class="article-content-image" src="${esc(src)}" alt="${esc(alt)}" loading="lazy"></figure>`:"";}).join(""):"";
- main.innerHTML=`<article class="article${p.imageSize==="small"?" article--small-images":""}"><header class="article-header"><h1 class="article-title">${esc(p.title)}</h1>${p.dateLabel?`<p class="article-date">${esc(p.dateLabel)}</p>`:""}</header>${p.image?`<img class="article-image" src="${esc(p.image)}" alt="${esc(p.imageAlt||p.title)}">`:""}<div class="article-content">${paras}${gallery?`<div class="article-gallery">${gallery}</div>`:""}${p.byline?`<p class="article-byline"><em>${esc(p.byline)}</em></p>`:""}</div><p class="article-back"><a href="./index.html">← Back to all posts</a></p></article>`;
+ main.innerHTML=`<article class="article${p.imageSize==="small"?" article--small-images":""}"><header class="article-header"><h1 class="article-title">${esc(p.title)}</h1>${p.dateLabel?`<p class="article-date">${esc(p.dateLabel)}</p>`:""}</header>${p.image?`<img class="article-image" src="${esc(p.image)}" alt="${esc(p.imageAlt||p.title)}">`:""}<div class="article-content">${paras}${gallery?`<div class="article-gallery">${gallery}</div>`:""}${p.byline?`<p class="article-byline"><em>${esc(p.byline)}</em></p>`:""}</div><p class="article-back"><a href="./index.html">← Back to homepage</a></p></article>`;
 }
 async function renderList(){
  const box=document.getElementById("list-items"),path=listMain.dataset.list;
