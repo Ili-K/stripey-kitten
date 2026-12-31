@@ -6,6 +6,7 @@
   "image": "./assets/images/jak-uvarit-bylinkovy-caj/bylinkovy-caj.jpg",
   "imageAlt": "Mandarinky v dlani a hrnek čaje",
   "imageSize": "small",
+  "preview": "square",
   "paragraphs": [
     "Jak uvařit lahodný bylinkový čaj?",
     "Opravdu silnej utrejch, kdy se čaj louhuje 15 minut a víc, si dělám, jenom když je mi opravdu ouvej. Musím se přiznat, že mi ty dlouho louhovaný čaje nechutnají a rozhodně bych je nechtěla pít každý den. Při obyčejném každodenním popíjení louhuju bylinky velmi krátce – kolem 3 minut. Potom čaj sleju a sladím medem. No a dneska jsem to ještě doplnila roztomilejma mandarinkama.",
@@ -13,5 +14,5 @@
     "A ještě poslední tip – nejlahodnější čaj připravíme z bylin, které byly sušené v celku, před přípravou čaje je ale můžeme lehce nalámat, aby se nám vešly do hrníčku."
   ],
   "gallery": [],
-  "byline": "Napsala Moon Affair"
+  "byline": "– napsala Moon Affair"
 }

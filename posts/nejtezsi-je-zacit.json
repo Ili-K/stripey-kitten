@@ -6,9 +6,10 @@
   "image": "./assets/images/nejtezsi-je-zacit/zacatek.jpg",
   "imageAlt": "Hrnek čaje, lotosový svícen a pokojová rostlina",
   "imageSize": "small",
+  "preview": "square",
   "paragraphs": [
     "Mám obrovskou chuť sdělovat věci světu. Vždycky se říká, že nejtěžší je začít, ale pro mě je určitě nejtěžší překonat to, že můj obsah nebude dokonalej, že vždycky budu směřovat k ideálu, ale nikdy ho nedosáhnu. Není v tý nedosažitelnosti vlastně krása a uspokojení?"
   ],
   "gallery": [],
-  "byline": "Napsala Moon Affair"
+  "byline": "– napsala Moon Affair"
 }

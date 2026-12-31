@@ -6,6 +6,7 @@
   "image": "./assets/images/domaci-vykurovadlo/vykurovadlo.jpg",
   "imageAlt": "Doutnající šalvějové vykuřovadlo před svíčkami",
   "imageSize": "small",
+  "preview": "square",
   "paragraphs": [
     "Jak na domácí vykuřovadlo ze šalvěje lékařské?",
     "Pro sběr očistných bylin si velmi ráda vybírám mocné dny v roce – teď to může být třeba Samhain.",
@@ -13,5 +14,5 @@
     "Šalvěj svážeme do svazečků a sušíme hlavou vzhůru. Po usušení můžeme začít vykuřovat."
   ],
   "gallery": [],
-  "byline": "Napsala Moon Affair"
+  "byline": "– napsala Moon Affair"
 }

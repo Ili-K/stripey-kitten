@@ -6,6 +6,7 @@
   "image": "./assets/images/kostivalova-mast/mast-1.jpg",
   "imageAlt": "Kelímek kostivalové masti na kostkované utěrce",
   "imageSize": "small",
+  "preview": "square",
   "paragraphs": [
     "Trpím chronickou bolestí pánevního dna, mám totiž zlomenou a špatně srostlou kostrč. Mám úžasnou fyzioterapeutku a lékařku, které mi hodně pomáhají, a poctivě cvičím. Nicméně občas ani to nestačí a je potřeba trochu čar a kouzel, aby mě úplně nepohltila frustrace z toho, že už „tu bolest přeci řeším 5 let a ona je tu pořád se mnou“.",
     "Kostivalová mast: rozpusť lanolin ve vodní lázni a přidej stejné množství kostivalové tinktury. Míchej, dokud se složky nespojí. Pak přidej bambucké máslo ve stejném množství, jako lanolinu bylo. Promíchej, nalij do nádobky a nech vychladnout.",
@@ -21,5 +22,5 @@
       "alt": "Láhev kostivalové tinktury se štítkem"
     }
   ],
-  "byline": "Napsala Moon Affair"
+  "byline": "– napsala Moon Affair"
 }

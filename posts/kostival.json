@@ -6,6 +6,7 @@
   "image": "./assets/images/kostival/kostival-1.jpg",
   "imageAlt": "Rostlina kostivalu u zdi v trávě",
   "imageSize": "small",
+  "preview": "square",
   "paragraphs": [
     "Kostival lékařský a moje pojetí zahrádky à la zběsilý intuitivní sázení bylinek, když na mě zrovna dolehne zahrádková múza."
   ],
@@ -15,5 +16,5 @@
       "alt": "Detail poupat kostivalu mezi prsty"
     }
   ],
-  "byline": "Napsala Moon Affair"
+  "byline": "– napsala Moon Affair"
 }
