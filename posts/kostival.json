@@ -1,0 +1,18 @@
+{
+  "slug": "kostival",
+  "title": "Kostival",
+  "date": "2021-05-07",
+  "dateLabel": "May 7, 2021",
+  "image": "./assets/images/kostival/kostival-1.jpg",
+  "imageAlt": "Rostlina kostivalu u zdi v trávě",
+  "imageSize": "small",
+  "paragraphs": [
+    "Kostival lékařský a moje pojetí zahrádky à la zběsilý intuitivní sázení bylinek, když na mě zrovna dolehne zahrádková múza."
+  ],
+  "gallery": [
+    {
+      "src": "./assets/images/kostival/kostival-2.jpg",
+      "alt": "Detail poupat kostivalu mezi prsty"
+    }
+  ]
+}

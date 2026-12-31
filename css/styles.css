@@ -238,6 +238,35 @@ a.pagination-button:focus-visible {
   margin: 0 0 1.1em;
 }
 
+.article-figure {
+  margin: 0 0 28px;
+}
+
+.article-content-image {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* Posts with "imageSize": "small", for photos too small to fill the article width. */
+.article--small-images .article-image,
+.article--small-images .article-figure {
+  width: 240px;
+  max-width: 100%;
+}
+
+.article--small-images .article-gallery {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 16px;
+  margin-top: 28px;
+}
+
+.article--small-images .article-figure {
+  margin: 0;
+}
+
 .item-list {
   margin: 0;
   padding: 0;

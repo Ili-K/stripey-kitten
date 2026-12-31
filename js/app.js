@@ -33,7 +33,7 @@ function renderPost(){
  document.title=p.title+" | Stripey Kitten";
  const paras=Array.isArray(p.paragraphs)?p.paragraphs.map(t=>`<p>${esc(t)}</p>`).join(""):"";
  const gallery=Array.isArray(p.gallery)?p.gallery.map(i=>{const src=typeof i==="string"?i:i.src,alt=typeof i==="string"?"":(i.alt||"");return src?`<figure class="article-figure"><img class="article-content-image" src="${esc(src)}" alt="${esc(alt)}" loading="lazy"></figure>`:"";}).join(""):"";
- main.innerHTML=`<article class="article"><header class="article-header"><h1 class="article-title">${esc(p.title)}</h1>${p.dateLabel?`<p class="article-date">${esc(p.dateLabel)}</p>`:""}</header>${p.image?`<img class="article-image" src="${esc(p.image)}" alt="${esc(p.imageAlt||p.title)}">`:""}<div class="article-content">${paras}${gallery}</div><p class="article-back"><a href="./index.html">← Back to all posts</a></p></article>`;
+ main.innerHTML=`<article class="article${p.imageSize==="small"?" article--small-images":""}"><header class="article-header"><h1 class="article-title">${esc(p.title)}</h1>${p.dateLabel?`<p class="article-date">${esc(p.dateLabel)}</p>`:""}</header>${p.image?`<img class="article-image" src="${esc(p.image)}" alt="${esc(p.imageAlt||p.title)}">`:""}<div class="article-content">${paras}${gallery?`<div class="article-gallery">${gallery}</div>`:""}</div><p class="article-back"><a href="./index.html">← Back to all posts</a></p></article>`;
 }
 async function renderList(){
  const box=document.getElementById("list-items"),path=listMain.dataset.list;
