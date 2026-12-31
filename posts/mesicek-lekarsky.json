@@ -1,0 +1,20 @@
+{
+  "slug": "mesicek-lekarsky",
+  "title": "Měsíček lékařský",
+  "date": "2020-10-26",
+  "dateLabel": "Oct 26, 2020",
+  "image": "./assets/images/mesicek-lekarsky/mesicek-1.jpg",
+  "imageAlt": "Oranžové květy měsíčku na zahradě",
+  "imageSize": "small",
+  "paragraphs": [
+    "Dá se z něj udělat čaj, mast, olej nebo tinktura. Měsíček je univerzální a bezpečná bylinka, působí protizánětlivě a hojivě jak zvenku, tak zevnitř.",
+    "Nám ještě kvete na zahradě, takže ho při úplňku tuto sobotu sklidím a ještě uvidím, jak ho zpracuju. Teď je také vhodná doba na sběr semen, která si můžeme na jaře zasadit."
+  ],
+  "gallery": [
+    {
+      "src": "./assets/images/mesicek-lekarsky/mesicek-2.jpg",
+      "alt": "Semena měsíčku v misce"
+    }
+  ],
+  "byline": "Napsala Moon Affair"
+}
