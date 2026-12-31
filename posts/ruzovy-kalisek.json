@@ -1,0 +1,23 @@
+{
+  "slug": "ruzovy-kalisek",
+  "title": "Růžový kalíšek",
+  "date": "2026-07-26",
+  "dateLabel": "Jul 26, 2026",
+  "image": "./assets/images/ruzovy-kalisek/hrnek-1.jpg",
+  "imageAlt": "Detail růžového hrníčku s tečkami",
+  "imageWidth": 800,
+  "imageHeight": 1200,
+  "paragraphs": [
+    "Zamilovala jsem si točit tenký stěny. Je to pro mě zatím hodně práce a vymazlování, ale ten pocit lehkosti, když z hrníčku piju ranní kávu. Mmm."
+  ],
+  "gallery": [
+    {
+      "src": "./assets/images/ruzovy-kalisek/hrnek-2.jpg",
+      "alt": "Růžový hrníček v pruhu světla"
+    },
+    {
+      "src": "./assets/images/ruzovy-kalisek/hrnek-3.jpg",
+      "alt": "Růžový hrníček shora"
+    }
+  ]
+}

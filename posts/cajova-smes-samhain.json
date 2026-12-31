@@ -5,8 +5,9 @@
   "dateLabel": "Nov 1, 2020",
   "image": "./assets/images/cajova-smes-samhain/samhain.jpg",
   "imageAlt": "Sušené bylinky, levandule, sedmikrásky a pomerančová kůra",
+  "imageWidth": 564,
+  "imageHeight": 560,
   "imageSize": "small",
-  "preview": "square",
   "paragraphs": [
     "Čajová směs Samhain – trochu uklidňující, trochu povzbuzující.",
     "Aneb dnešní ranní experiment, kdy jsem se jako každé ráno ocitla před těžkou volbou, jestli si dát Earl Grey s mlíkem a medem, nebo bylinkovej čaj.",

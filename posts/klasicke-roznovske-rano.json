@@ -1,0 +1,17 @@
+{
+  "slug": "klasicke-roznovske-rano",
+  "title": "Klasické rožnovské ráno s mým Valachem",
+  "date": "2026-09-12",
+  "dateLabel": "Sep 12, 2026",
+  "image": "./assets/images/klasicke-roznovske-rano/ovce-1.jpg",
+  "imageAlt": "Stádo ovcí před dřevěnou chalupou",
+  "imageWidth": 1416,
+  "imageHeight": 941,
+  "paragraphs": [],
+  "gallery": [
+    {
+      "src": "./assets/images/klasicke-roznovske-rano/ovce-2.jpg",
+      "alt": "Ovce běží v mlze podél ohrady"
+    }
+  ]
+}

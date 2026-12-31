@@ -5,8 +5,9 @@
   "dateLabel": "May 7, 2021",
   "image": "./assets/images/kostival/kostival-1.jpg",
   "imageAlt": "Rostlina kostivalu u zdi v trávě",
+  "imageWidth": 564,
+  "imageHeight": 562,
   "imageSize": "small",
-  "preview": "square",
   "paragraphs": [
     "Kostival lékařský a moje pojetí zahrádky à la zběsilý intuitivní sázení bylinek, když na mě zrovna dolehne zahrádková múza."
   ],

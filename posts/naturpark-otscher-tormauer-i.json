@@ -1,0 +1,19 @@
+{
+  "slug": "naturpark-otscher-tormauer-i",
+  "title": "Naturpark Ötscher-Tormäuer I",
+  "date": "2026-08-21",
+  "dateLabel": "Aug 21, 2026",
+  "image": "./assets/images/naturpark-otscher-tormauer-i/brouk-1.jpg",
+  "imageAlt": "Červený brouk na ohnutém stonku",
+  "imageWidth": 960,
+  "imageHeight": 1200,
+  "paragraphs": [
+    "Při focení rostlin jsem si začala všímat, že skoro nikdy nejsou samy. Většinou je najdu ve společnosti nějakýho hmyzáka. Baví mě ty interakce a ráda si teď čtu o broucích. Najednou to není nudná poznávačka z biologie a pamatování si, kolik má kterej hmyzák nožiček a chapadel."
+  ],
+  "gallery": [
+    {
+      "src": "./assets/images/naturpark-otscher-tormauer-i/brouk-2.jpg",
+      "alt": "Červený brouk leze po listu"
+    }
+  ]
+}

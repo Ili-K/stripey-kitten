@@ -1,0 +1,23 @@
+{
+  "slug": "naturpark-otscher-tormauer-ii",
+  "title": "Naturpark Ötscher-Tormäuer II",
+  "date": "2026-08-22",
+  "dateLabel": "Aug 22, 2026",
+  "image": "./assets/images/naturpark-otscher-tormauer-ii/otscher-1.jpg",
+  "imageAlt": "Průzračná voda nad skalnatým dnem a větve",
+  "imageWidth": 1200,
+  "imageHeight": 800,
+  "paragraphs": [
+    "Klikatý horský cesty, jeleni v noci na silnici, sami v luxusním kempu za 12 euro. Druhou noc ve stanu vedle horský chaty. Vařič nám zakázali kvůli požárům, jíme k večeři místo těstovin rakouskej guláš. Druhej den seběhnout dolů a zpátky do Prahy. Po cestě stavíme v horský chatičce na kafíčko. Rakouská babička má na zdi vystavenou fotku, jak její manžel jede na lanovce s ovcí."
+  ],
+  "gallery": [
+    {
+      "src": "./assets/images/naturpark-otscher-tormauer-ii/otscher-3.jpg",
+      "alt": "Horská říčka mezi skalami"
+    },
+    {
+      "src": "./assets/images/naturpark-otscher-tormauer-ii/otscher-4.jpg",
+      "alt": "Odraz nebe a stromů v tůni"
+    }
+  ]
+}

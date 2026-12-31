@@ -1,0 +1,23 @@
+{
+  "slug": "malerweg",
+  "title": "Malerweg, Německo.",
+  "date": "2026-06-04",
+  "dateLabel": "Jun 4, 2026",
+  "image": "./assets/images/malerweg/malerweg-1.jpg",
+  "imageAlt": "Ruka na děravém pískovci",
+  "imageWidth": 1114,
+  "imageHeight": 1440,
+  "paragraphs": [
+    "Pískovcový skály jsou hodně taktilní."
+  ],
+  "gallery": [
+    {
+      "src": "./assets/images/malerweg/malerweg-2.jpg",
+      "alt": "Pískovcová skála proti obloze"
+    },
+    {
+      "src": "./assets/images/malerweg/malerweg-3.jpg",
+      "alt": "Výhled na skalní věže a lesy"
+    }
+  ]
+}
